@@ -68,3 +68,4 @@ timestamp,symbol,strategy,candle_date,action,price,quantity,cash,equity,reason
 2026-12-16T11:32:43.902Z,BTC-USD,"ema_cross(fast=9,slow=21)",2026-12-15,HOLD,,0.00000000,100000.00,100000.00,no fresh signal - doing nothing is the strategy.
 2026-12-17T05:27:14.127Z,BTC-USD,"ema_cross(fast=9,slow=21)",2026-12-16,HOLD,,0.00000000,100000.00,100000.00,no fresh signal - doing nothing is the strategy.
 2026-12-18T04:52:14.511Z,BTC-USD,"ema_cross(fast=9,slow=21)",2026-12-17,HOLD,,0.00000000,100000.00,100000.00,no fresh signal - doing nothing is the strategy.
+2026-12-19T04:43:57.798Z,BTC-USD,"ema_cross(fast=9,slow=21)",2026-12-18,HOLD,,0.00000000,100000.00,100000.00,no fresh signal - doing nothing is the strategy.
